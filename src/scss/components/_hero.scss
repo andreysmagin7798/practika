@@ -1,0 +1,49 @@
+.hero {
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 532px;
+    }
+
+    &__left {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        h1 {
+            font-family: Tektur, sans-serif;
+            font-size: 52px;
+            font-weight: bolder;
+            margin: 0;
+        }
+
+        p {
+            margin: 0;
+            color: var(--blue-color);
+        }
+
+        .buttons {
+            display: flex;
+            gap: 14px;
+        }
+    }
+
+    &__button {
+        padding: 16px 28px;
+        background-color: var(--orange-color);
+        color: var(--light-color);
+        border-radius: 12px;
+        font-weight: bold;
+
+        &--white {
+            background-color: var(--gray-color);
+            color: var(--dark-color);
+        }
+    }
+
+    &__image {
+        max-width: 632px;
+        width: 100%;
+    }
+}

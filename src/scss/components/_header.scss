@@ -1,1 +1,41 @@
-// ваш код
+.header {
+    background-color: var(--light-color);
+    padding-top: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--gray-color);
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 100%;
+    }
+
+    .logotype {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        svg {
+            width: 32px;
+            height: 32px;
+        }
+        p {
+            font-family: Tektur, sans-serif;
+            font-size: 22px;
+            font-weight: bolder;
+            margin: 0;
+        }
+    }
+    ul {
+        display: flex;
+        align-items: center;
+        gap: 36px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+
+        a {
+            color: var(--dark-color);
+        }
+    }
+}
