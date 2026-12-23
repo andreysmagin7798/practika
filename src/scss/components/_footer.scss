@@ -6,6 +6,11 @@
         display: flex;
         align-items: center;
         justify-content: space-between;
+        
+        @include small-tablet {
+            flex-direction: column;
+            align-items: start;
+        }
     }
 
     .logotype__text {
@@ -19,6 +24,11 @@
         display: flex;
         gap: 24px;
         align-items: center;
+
+        @include small-tablet {
+            flex-direction: column;
+            align-items: start;
+        }
     }
     
     &__copyright {
@@ -34,6 +44,13 @@
         list-style: none;
         margin: 0;
         padding: 0;
+
+        @include small-tablet {
+            flex-direction: column;
+            align-items: start; 
+            margin-top: 20px;
+            gap: 12px;
+        }
 
         a {
             color: var(--dark-color);
