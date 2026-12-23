@@ -1,0 +1,58 @@
+.feedback {
+    padding-top: 88px;
+    padding-bottom: 88px;
+
+    &__card {
+        background-color: var(--dark-color);
+        color: var(--light-color);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 92px;
+        padding: 64px;
+        border-radius: 28px;
+        
+        &-left {
+            h2 {
+                font-family: Tektur, sans-serif;
+                font-weight: bolder;
+                font-size: 36px;
+                margin: 0;
+            }
+
+            p {
+                font-size: 17px;
+                color: var(--light-blue-color);
+            }
+        }
+
+        form {
+            label {
+                display: block;
+                margin-bottom: 8px;
+                font-size: 14px;
+                color: var(--gray-color);
+            }
+            input {
+                width: 480px;
+                margin-bottom: 18px;
+                padding: 18px 16px;
+                border-radius: 12px;
+                border: 1px solid var(--form-stoke-color);
+                background-color: var(--form-dark-color);
+                color: var(--light-color)
+            }
+
+            button {
+                padding: 16px 28px;
+                background-color: var(--orange-color);
+                color: var(--light-color);
+                border-radius: 12px;
+                font-weight: bold;
+                border: none;
+                width: 100%;
+                margin-top: 6px;
+            }   
+        }
+    }
+}
