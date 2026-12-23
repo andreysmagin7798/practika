@@ -2,6 +2,11 @@
     padding-top: 88px;
     padding-bottom: 88px;
 
+    @include tablet {
+        padding-right: 32px;
+        padding-left: 32px;
+    }
+
     &__card {
         background-color: var(--dark-color);
         color: var(--light-color);
@@ -11,6 +16,11 @@
         gap: 92px;
         padding: 64px;
         border-radius: 28px;
+
+        @include tablet {
+            flex-direction: column;
+            gap: 32px;
+        }
         
         &-left {
             h2 {
@@ -27,6 +37,9 @@
         }
 
         form {
+            @include tablet {
+                width: 100%;
+            }
             label {
                 display: block;
                 margin-bottom: 8px;
@@ -40,7 +53,10 @@
                 border-radius: 12px;
                 border: 1px solid var(--form-stoke-color);
                 background-color: var(--form-dark-color);
-                color: var(--light-color)
+                color: var(--light-color);
+                @include tablet {
+                    width: 100%;
+                }
             }
 
             button {

@@ -2,6 +2,10 @@
     padding-top: 88px;
     padding-bottom: 88px;
     background-color: var(--gray-color);
+    @include tablet {
+        padding-right: 32px;
+        padding-left: 32px;
+    }
     
     .container {
         display: flex;
@@ -19,7 +23,11 @@
     &__cards {
         display: grid;
         grid-template-columns: repeat(4, 1fr);
-        gap: 24px
+        gap: 24px;
+
+        @include tablet {
+            grid-template-columns: repeat(2, 1fr);
+        }
     }
 
     &__card {
