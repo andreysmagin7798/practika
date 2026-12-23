@@ -85,3 +85,5 @@
 // };
 
 // validateForms('.form-1', rules1, afterForm);
+
+import './functions/upload_request.js';
